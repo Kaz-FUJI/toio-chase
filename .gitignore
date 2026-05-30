@@ -1,0 +1,21 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# Python virtual environment
+toio_env/
+
+# Third-party packages managed by vcstool (see toio.repos)
+src/toio_ros2/
+src/toio_navigation/
+src/toio_description/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor
+.vscode/
+*.swp

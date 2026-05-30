@@ -1,0 +1,13 @@
+repositories:
+  src/toio_ros2:
+    type: git
+    url: https://github.com/atinfinity/toio_ros2.git
+    version: jazzy
+  src/toio_navigation:
+    type: git
+    url: https://github.com/atinfinity/toio_navigation.git
+    version: jazzy
+  src/toio_description:
+    type: git
+    url: https://github.com/atinfinity/toio_description.git
+    version: main
